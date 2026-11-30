@@ -241,6 +241,14 @@ Choose the one you like to try with clicks instead of code:
 
 1. **Applications**:
 
+   + Thanks [CutoutVideo](https://cutoutvideo.com): CutoutVideo employs BiRefNet_HR-matting to export a transparent WebM and a green-screen MP4 of your custom video.
+
+    <p align="center"><img height="300" alt="CutoutVideo_screenshot" src="https://github.com/user-attachments/assets/95dc6efd-5b80-45b4-bb5f-4508ca97e3e9" /></p>
+
+   + Thanks [katana.video](https://katana.video/remove-background): katana.video has also provided an online service by BiRefNet_lite to remove image backgrounds at full resolution without uploading.
+
+    <p align="center"><img height="300" alt="CutoutVideo_screenshot" src="https://private-user-images.githubusercontent.com/5678502/708235604-23c2169b-253c-4e5f-ba44-7fefa287b468.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTYwMDA3MzgsIm5iZiI6MTc5NjAwMDQzOCwicGF0aCI6Ii81Njc4NTAyLzcwODIzNTYwNC0yM2MyMTY5Yi0yNTNjLTRlNWYtYmE0NC03ZmVmYTI4N2I0NjgucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MTEzMCUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjExMzBUMDEwMDM4WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9M2Q4NWI4ZGU3NWVjY2YwZDA1MGM5MmJkYzRmZjgyNjVlZGEyNDEyYWJlMjZmNThlNGRhOWYzN2JkY2NhYmYyYiZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGcG5nIn0.nGjv10bxfTVWYKgaS1Q6cseVjUZ11CtnkLxxfNrhJ4U" /></p>
+
    + Thanks [sticraft](https://sticraft.com/background-eraser): Sticraft has also provided an online service for removing background with BiRefNet_lite. It runs with ONNX Runtime Web to avoid sending your images to the server.
 
     <p align="center"><img height="300" alt="Sticraft_screenshot" src="https://github.com/user-attachments/assets/f01d8f2f-177e-46b7-b9d5-787bdd45f74d" /></p>
