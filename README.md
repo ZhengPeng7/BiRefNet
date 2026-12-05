@@ -37,6 +37,14 @@
     <a href="https://trendshift.io/repositories/11502" target="_blank"><img src="https://trendshift.io/api/badge/repositories/11502" alt="ZhengPeng7%2FBiRefNet | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 </div>
 
+> [!IMPORTANT]
+> **BiRefNet-V2 is released!** :tada: You are welcome to try it: [code](https://github.com/ZhengPeng7/BiRefNet-V2), [paper](https://arxiv.org/pdf/2611.11272), [online demo](https://huggingface.co/spaces/ZhengPeng7/BiRefNet_demo).
+>
+> What it offers over BiRefNet in practice:
+> + **Much cheaper training and fine-tuning**: 50 epochs instead of 600, starting from `6.5 GB` of GPU memory.
+> + **Ultra-high resolution, natively**: up to `12160x12160` for inference and `7552x7552` for training (268 GB GPU); the only ceiling is GPU memory.
+> + **Faster and lighter inference** (DIS5K, `1024x1024`; FPS on an RTX 5090): standard `.936` maxF, `18.4 FPS`, `3.2 GB`; lite `.911` maxF, `34.1 FPS`, `2.0 GB`; BiRefNet `.896` maxF, `15.3 FPS`, `3.5 GB`.
+
 <div align="center">
 
 |            *DIS-Sample_1*        |             *DIS-Sample_2*        |
