@@ -23,6 +23,7 @@
   <a href='https://www.birefnet.cv'><img src='https://img.shields.io/badge/Page-Project-red'></a>&ensp; 
   <a href='https://drive.google.com/drive/folders/1s2Xe0cjq-2ctnJBR24563yMSCOu4CcxM'><img src='https://img.shields.io/badge/GDrive-Stuff-green'></a>&ensp; 
   <a href='LICENSE'><img src='https://img.shields.io/badge/License-MIT-yellow'></a>&ensp; 
+  <a href='#commercial-use-of-the-released-weights'><img src='https://img.shields.io/badge/Commercial%20use-Yes%2C%20see%20conditions-brightgreen'></a>&ensp; 
   <a href='https://huggingface.co/spaces/ZhengPeng7/BiRefNet_demo'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20HF-Space-blue'></a>&ensp; 
   <a href='https://huggingface.co/ZhengPeng7/BiRefNet'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20HF-Model-blue'></a>&ensp; 
 </div>
@@ -44,6 +45,13 @@
 > + **Much cheaper training and fine-tuning**: 50 epochs instead of 600, starting from `6.5 GB` of GPU memory.
 > + **Ultra-high resolution, natively**: up to `12160x12160` for inference and `7552x7552` for training (268 GB GPU); the only ceiling is GPU memory.
 > + **Faster and lighter inference** (DIS5K, `1024x1024`; FPS on an RTX 5090): standard `.936` maxF, `18.4 FPS`, `3.2 GB`; lite `.911` maxF, `34.1 FPS`, `2.0 GB`; BiRefNet `.896` maxF, `15.3 FPS`, `3.5 GB`.
+
+> [!IMPORTANT]
+> **Commercial use of the released weights**
+>
+> **Short answer: yes, the released weights may be used commercially**, provided you comply with the [**MIT License**](https://opensource.org/license/mit). You do **not** need to comply with, or obtain permission under, the terms of the training datasets, even though some of them are non-commercial / research-only.
+>
+> The reasons, what this does not cover, and the disclaimer (this is the author's own assessment, **not legal advice**) are in [Commercial Use of the Released Weights](#commercial-use-of-the-released-weights).
 
 <div align="center">
 
@@ -161,6 +169,8 @@ You can access the **inference API** service of BiRefNet on [FAL](https://fal.ai
 > Datasets and datasets are suggested to be downloaded from official pages. But you can also download the packaged ones: [DIS](https://drive.google.com/drive/folders/1hZW6tAGPJwo9mPS7qGGGdpxuvuXiyoMJ), [HRSOD](https://drive.google.com/drive/folders/18_hAE3QM4cwAzEAKXuSNtKjmgFXTQXZN), [COD](https://drive.google.com/drive/folders/1EyHmKWsXfaCR9O0BiZEc3roZbRcs4ECO), [Backbones](https://drive.google.com/drive/folders/1cmce_emsS8A5ha5XT2c_CZiJzlLM81ms).
 >
 > Find performances (almost all metrics) of all models in the `exp-TASK_SETTINGS` folders in [[**stuff**](https://drive.google.com/drive/folders/1s2Xe0cjq-2ctnJBR24563yMSCOu4CcxM)].
+>
+> For commercial use of the released weights, see [Commercial Use of the Released Weights](#commercial-use-of-the-released-weights).
 
 
 
@@ -255,7 +265,7 @@ Choose the one you like to try with clicks instead of code:
 
    + Thanks [katana.video](https://katana.video/remove-background): katana.video has also provided an online service by BiRefNet_lite to remove image backgrounds at full resolution without uploading.
 
-    <p align="center"><img height="300" alt="CutoutVideo_screenshot" src="https://private-user-images.githubusercontent.com/5678502/708235604-23c2169b-253c-4e5f-ba44-7fefa287b468.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTYwMDA3MzgsIm5iZiI6MTc5NjAwMDQzOCwicGF0aCI6Ii81Njc4NTAyLzcwODIzNTYwNC0yM2MyMTY5Yi0yNTNjLTRlNWYtYmE0NC03ZmVmYTI4N2I0NjgucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MTEzMCUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjExMzBUMDEwMDM4WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9M2Q4NWI4ZGU3NWVjY2YwZDA1MGM5MmJkYzRmZjgyNjVlZGEyNDEyYWJlMjZmNThlNGRhOWYzN2JkY2NhYmYyYiZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGcG5nIn0.nGjv10bxfTVWYKgaS1Q6cseVjUZ11CtnkLxxfNrhJ4U" /></p>
+    <p align="center"><img height="300" alt="katana.video_screenshot" src="https://github.com/user-attachments/assets/23c2169b-253c-4e5f-ba44-7fefa287b468" /></p>
 
    + Thanks [sticraft](https://sticraft.com/background-eraser): Sticraft has also provided an online service for removing background with BiRefNet_lite. It runs with ONNX Runtime Web to avoid sending your images to the server.
 
@@ -267,7 +277,7 @@ Choose the one you like to try with clicks instead of code:
 
    + Thanks [CNAPS.AI/BiRefNet](https://docs.cnaps.ai/birefnet): CNAPS.AI has provided a flexible [workflow](https://cnaps.ai/community/318c3e9a-c93c-462a-8d26-e725f1c0a95e) of BiRefNet on their online inference service platform. You can check their [blog](https://docs.cnaps.ai/birefnet) for an easy tutorial and more adaptable parameters to better use BiRefNet there.
 
-    <p align="center"><img height="300" alt="ComfyUI-Org/BiRefNet" src="https://images.spr.so/cdn-cgi/imagedelivery/j42No7y-dcokJuNgXeA0ig/8e3d6508-f5d2-482c-8593-af16f9184030/screenshot_2026-07-23_at_11.40.45_am/quality=99" /></p>
+    <p align="center"><img height="300" alt="CNAPS.AI_screenshot" src="https://images.spr.so/cdn-cgi/imagedelivery/j42No7y-dcokJuNgXeA0ig/8e3d6508-f5d2-482c-8593-af16f9184030/screenshot_2026-07-23_at_11.40.45_am/quality=99" /></p>
 
    + Thanks [Comfy-Org/BiRefNet](https://blog.comfy.org/p/new-open-source-models-now-in-comfyui): ComfyUI has provided their official integration of BiRefNet. You can check their [blog](https://blog.comfy.org/i/197285326/birefnet-high-resolution-background-and-object-segmentation) for a possibly easier way to use BiRefNet in ComfyUI.
 
@@ -458,6 +468,32 @@ I really hope you enjoy this project and use it in more works to achieve new SOT
 <p align="center"><img src="https://drive.google.com/thumbnail?id=1TYZF8pVZc2V0V6g3ik4iAr9iKvJ8BNrf&sz=w1620" /></p>
 
 <p align="center"><img src="https://drive.google.com/thumbnail?id=1ZGHC32CAdT9cwRloPzOCKWCrVQZvUAlJ&sz=w1620" /></p>
+
+
+## Commercial Use of the Released Weights
+
+**Short answer: yes, the released weights may be used commercially**, provided you comply with the [**MIT License**](https://opensource.org/license/mit). You do **not** need to comply with, or obtain permission under, the terms of the training datasets, even though some of them are non-commercial / research-only. In our assessment, those terms do not extend to users of the weights, for the following reasons.
+
+#### Why the non-commercial terms of some training datasets do not affect your use of the weights
+
+<details><summary>The three reasons, with their sources</summary>
+
+1. **The weights contain no training data.** They store learned parameters, not copies of the training images or annotations, in whole or in part. The model outputs only a mask / alpha matte for your own input image and cannot reproduce training images. The UK Court of Appeal has held that model weights which do not store copies of the training works are not an "infringing copy" ([*Getty Images v Stability AI* [2026] EWCA Civ 1599](https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599), dismissing the appeal from [[2025] EWHC 2863 (Ch)](https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/2863)). Advocate General Szpunar likewise described as far-fetched the inference that reproductions are stored inside a trained model ([CJEU, C-250/25, *Like Company v Google*, Opinion of 3 Nov 2026](https://curia.europa.eu/juris/documents.jsf?num=C-250/25)). A German first-instance court reached a different result for an LLM that memorised and could regurgitate song lyrics ([*GEMA v OpenAI*, LG München I, 42 O 14139/24, 11 Nov 2025](https://www.gesetze-bayern.de/Content/Document/Y-300-Z-GRURRS-B-2025-N-30204); under appeal). That reasoning concerns verbatim memorisation of the works, which a segmentation model does not perform.
+
+2. **Dataset terms bind only those who accept them.** Dataset terms of use are agreements between the dataset providers and the parties who obtained the data under them. If you only use the released weights and never access the datasets, you are not a party to those agreements (privity of contract; e.g. [Art. 1372 of the Italian Civil Code](https://www.brocardi.it/codice-civile/libro-quarto/titolo-ii/capo-v/sezione-i/art1372.html)).
+
+3. **The training was conducted for scientific research.** In the EU, reproductions made by research organisations for text and data mining for scientific research are permitted ([Directive (EU) 2019/790, Art. 3](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0790); implemented in Italy by [Art. 70-ter of Law 633/1941](https://brocardi.it/legge-diritto-autore/titolo-i/capo-v/sezione-i/art70ter.html)), and contractual terms contrary to this exception are unenforceable ([Directive (EU) 2019/790, Art. 7(1)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0790)). Creative Commons 4.0 licenses likewise do not apply where a copyright exception or limitation applies ([CC 4.0 legal code, Sec. 2(a)(2)](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en); see also [CC's guidance on AI training](https://creativecommons.org/using-cc-licensed-works-for-ai-training-2/)).
+
+</details>
+
+#### What this does not cover
+
+- **The datasets themselves.** They are not part of this release. If you want to use any training dataset directly (e.g. to fine-tune or retrain), obtain it from its official source and comply with its own terms, which may prohibit commercial use.
+- **Your outputs and deployment.** You remain responsible for how you use the model and its outputs, and for complying with the laws applicable to your product and jurisdiction.
+
+#### Disclaimer
+
+The above is the author's own assessment of the law as of December 2026, provided in good faith for your information. It is **not legal advice**, and the author accepts **no legal liability** for any use of the weights or for any reliance on this notice. The weights are provided "AS IS", without warranty of any kind, as stated in the MIT License. If your commercial use carries significant risk, please consult your own legal counsel.
 
 
 ## Acknowledgement:
