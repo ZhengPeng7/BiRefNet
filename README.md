@@ -101,7 +101,7 @@ birefnet = AutoModelForImageSegmentation.from_pretrained('zhengpeng7/BiRefNet', 
 ```
 ## :flight_arrival: Inference Partner:
 You can access the **inference API** service of BiRefNet on [FAL](https://fal.ai) or click the `Deploy` button on our [HF model page](https://huggingface.co/ZhengPeng7/BiRefNet) to set up your own deployment.
-+ https://fal.ai/models/fal-ai/birefnet/v2
++ https://fal.ai/models/fal-ai/birefnet/v2 ("v2" is the version of this API endpoint; it serves the BiRefNet weights of this repo, not [BiRefNet-V2](https://github.com/ZhengPeng7/BiRefNet-V2))
 + https://ui.endpoints.huggingface.co/new?repository=ZhengPeng7/BiRefNet
 
 
